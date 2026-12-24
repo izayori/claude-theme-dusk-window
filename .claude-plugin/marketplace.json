@@ -1,0 +1,7 @@
+{
+  "name": "dusk-window",
+  "owner": { "name": "izayori" },
+  "plugins": [
+    { "name": "dusk-window", "source": "./", "description": "黄昏窗边：陶土橙配色的深色主题" }
+  ]
+}
